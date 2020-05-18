@@ -1,3 +1,5 @@
+![](https://github.com/my-Anki/Beautify-Anki/blob/master/screenshots/deckbrowser.png?raw=true)
+
 > The default customization settings are stored in the config file which you can access through: <br>
 > Anki's menu bar ➡️ tools ➡️ add-ons choose "Beautify Anki" then > Configuration
 
@@ -12,6 +14,7 @@ The images are placed in: <br>
 
 you can replace any of them with your favorite images.
 ### Decks' Icons
+![](https://github.com/my-Anki/Beautify-Anki/blob/master/screenshots/icons.png?raw=true)
 * The default icon for all the decks is stored in: <br>
 `addon folder ➡️ assets ➡️ deck_icons ➡️ default.png`
 to change it replace `default.png` with your desired icon [must be a png file]
@@ -26,9 +29,11 @@ to change it replace ` background.jpg` with your desired image [must be a jpg fi
 
 
 ###  The Colors
+![](https://github.com/my-Anki/Beautify-Anki/blob/master/screenshots/stats.PNG?raw=true) <br>
 This addon uses [materialize css](https://materializecss.com/) library. So, to change any of the default colors in the config file you'll need to get the color name from [here](https://materializecss.com/color.html) Under the Color Palette section
 
 ### The statistics Icons
+![](https://github.com/my-Anki/Beautify-Anki/blob/master/screenshots/stats2.PNG?raw=true) <br>
 Same as the colors you can pick a different icon from [here](https://materializecss.com/icons.html) and replace it with the default icon
 
 
